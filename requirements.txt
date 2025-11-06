@@ -1,0 +1,39 @@
+# Core dependencies
+# Note: asyncio is built-in to Python 3.7+
+aiohttp>=3.9.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Interactive Brokers
+ib-insync>=0.9.86
+
+# Data providers
+# thetadata (install separately if needed)
+
+# Reddit API
+praw>=7.7.0
+
+# LLM APIs
+openai>=1.0.0
+anthropic>=0.7.0
+# Note: Grok API uses standard HTTP (aiohttp already included)
+
+# Technical analysis
+ta-lib>=0.4.0  # May require system installation
+
+# Regime detection
+hmmlearn>=0.3.0
+
+# Options pricing (if needed)
+py_vollib>=1.0.1
+
+# Logging and utilities
+python-dotenv>=1.0.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+

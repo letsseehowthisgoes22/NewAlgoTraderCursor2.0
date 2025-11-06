@@ -1,0 +1,89 @@
+{
+  "account_size": 100000,
+  "database_path": "trading_system.db",
+  "log_level": "INFO",
+  "log_file": "trading_system.log",
+  "api_keys": {
+    "interactive_brokers": "",
+    "openai": "",
+    "anthropic": "",
+    "finnhub": "",
+    "benzinga": "",
+    "unusual_whales": "",
+    "spotgamma": "",
+    "tanuki": "",
+    "reddit": {
+      "client_id": "",
+      "client_secret": "",
+      "user_agent": "TradingBot/1.0"
+    },
+    "twitter": {
+      "bearer_token": ""
+    }
+  },
+  "risk_management": {
+    "max_position_risk": 0.02,
+    "max_sector_exposure": 0.15,
+    "daily_loss_limit": 0.02,
+    "weekly_loss_limit": 0.06,
+    "portfolio_heat_limit": 1.5,
+    "kelly_fraction": 0.25,
+    "max_drawdown": 0.15
+  },
+  "strategies": {
+    "iron_condor_0dte": {
+      "enabled": true,
+      "allocation": 0.30,
+      "target_width": 50,
+      "profit_target": 0.65,
+      "max_loss": 1.0,
+      "pinning_zone_tolerance": 0.02
+    },
+    "weekly_credit_spread": {
+      "enabled": false,
+      "allocation": 0.25
+    },
+    "jade_lizard": {
+      "enabled": false,
+      "allocation": 0.20
+    },
+    "dispersion_trade": {
+      "enabled": false,
+      "allocation": 0.15
+    },
+    "vol_of_vol_hedge": {
+      "enabled": false,
+      "allocation": 0.10
+    }
+  },
+  "regime_detection": {
+    "vix_threshold_low": 20,
+    "vix_threshold_high": 22,
+    "hmm_states": 3,
+    "regime_accuracy_target": 0.70
+  },
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-4",
+    "temperature": 0.3,
+    "max_tokens": 4000
+  },
+  "api_keys": {
+    "grok": "",
+    "anthropic_connections": []
+  },
+  "interactive_brokers": {
+    "host": "127.0.0.1",
+    "port": 7497,
+    "client_id": 1
+  },
+  "data_providers": {
+    "thetadata": {
+      "enabled": false,
+      "username": "",
+      "password": ""
+    }
+  },
+  "user_agent": "TradingBot/1.0 (contact@example.com)"
+}
+
